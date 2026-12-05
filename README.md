@@ -9,3 +9,21 @@ This project demonstrates the use of Git, GitHub and Markdown to manage and docu
 - [Installation](#installation)
 - [Usage](#usage)
 - [License](#license)
+
+## Introduction
+
+This repository is a practical introduction to version control.
+
+## Features
+
+## Installation
+
+Clone the repository using Git.
+
+## Usage
+
+Open README.md to explore the project.
+
+## License
+
+This project uses the MIT License.
