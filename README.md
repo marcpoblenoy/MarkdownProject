@@ -18,6 +18,12 @@ This repository is a practical introduction to version control.
 
 ## Features
 
+| Feature | Description | Status |
+| --- | --- | --- |
+| Git | Version control | Completed |
+| Markdown | Project documentation | Completed |
+| GitHub | Remote collaboration | In Progress |
+
 ## Installation
 
 Clone the repository using Git.
