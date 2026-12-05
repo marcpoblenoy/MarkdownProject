@@ -14,6 +14,8 @@ This project demonstrates the use of Git, GitHub and Markdown to manage and docu
 
 This repository is a practical introduction to version control.
 
+This project also demonstrates GitHub collaboration.
+
 ![Project Logo](images/logo.png)
 
 ## Features
