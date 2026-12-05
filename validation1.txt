@@ -1,0 +1,97 @@
+commit 5ab7f3d53c07a97a4dbddf622071ef2e77902176
+Author: Marc Mancilla <marmanpal@iespoblenou.org>
+Date:   Sat Dec 5 16:45:04 2026 +0100
+
+    Update Introduction of README.md
+
+ README.md | 2 ++
+ 1 file changed, 2 insertions(+)
+
+commit 0df802560a8c2d897ac3e6f3dae11781c13cd2ad
+Merge: d564c7b e640b0c
+Author: Marc Mancilla <marmanpal@iespoblenou.org>
+Date:   Sat Dec 5 16:44:08 2026 +0100
+
+    Merge add-license branch into main
+
+commit e640b0c65f9b505fc969c72c3651b95e53747878
+Author: Marc Mancilla <marmanpal@iespoblenou.org>
+Date:   Sat Dec 5 16:43:37 2026 +0100
+
+    Add MIT License
+
+ LICENSE.md | 9 +++++++++
+ 1 file changed, 9 insertions(+)
+
+commit d564c7b82e69cd029ac05bad6b93bc2c76a6f835
+Author: Marc Mancilla <marmanpal@iespoblenou.org>
+Date:   Sat Dec 5 16:42:12 2026 +0100
+
+    Enhance README with formatting
+
+ README.md | 17 +++++++++++++++++
+ 1 file changed, 17 insertions(+)
+
+commit 17d72c50c7088a35f2bc09dcd34e01ad264c807d
+Author: Marc Mancilla <marmanpal@iespoblenou.org>
+Date:   Sat Dec 5 16:40:33 2026 +0100
+
+    Add feature list table to README
+
+ README.md | 6 ++++++
+ 1 file changed, 6 insertions(+)
+
+commit 63962c4ec518465ccead69d008862c62789d7755
+Author: Marc Mancilla <marmanpal@iespoblenou.org>
+Date:   Sat Dec 5 16:38:54 2026 +0100
+
+    Add project logo to README
+
+ README.md       |   2 ++
+ images/logo.png | Bin 0 -> 5989 bytes
+ 2 files changed, 2 insertions(+)
+
+commit 5e0756b64bce3b89800d2eb3e0366746f8aa2e8e
+Author: Marc Mancilla <marmanpal@iespoblenou.org>
+Date:   Sat Dec 5 16:36:14 2026 +0100
+
+    Add sections to README
+
+ README.md | 18 ++++++++++++++++++
+ 1 file changed, 18 insertions(+)
+
+commit 688becebd3aef2825d2f06c960f8f0dc794d1a11
+Author: Marc Mancilla <marmanpal@iespoblenou.org>
+Date:   Sat Dec 5 16:36:14 2026 +0100
+
+    Add hyperlinks to README
+
+ README.md | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit 3684df91b1278a77cfc86fe217b7df15fa290036
+Author: Marc Mancilla <marmanpal@iespoblenou.org>
+Date:   Sat Dec 5 16:35:32 2026 +0100
+
+    Add Table of Contents to README
+
+ README.md | 8 ++++++++
+ 1 file changed, 8 insertions(+)
+
+commit 1d3b1cfd6b64094ea4e6adbcd9108d6bce5d3ac8
+Author: Marc Mancilla <marmanpal@iespoblenou.org>
+Date:   Sat Dec 5 16:34:14 2026 +0100
+
+    Add README with project introduction
+
+ README.md | 3 +++
+ 1 file changed, 3 insertions(+)
+
+commit fd1eb5870f2cc4c8e9053c6091c08f7e39de5f9f
+Author: Marc Mancilla <marmanpal@iespoblenou.org>
+Date:   Sat Dec 5 16:29:46 2026 +0100
+
+    Initial commit with .gitignore
+
+ .gitignore | 1 +
+ 1 file changed, 1 insertion(+)
